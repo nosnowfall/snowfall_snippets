@@ -6,12 +6,14 @@ def main():
 
 if __name__ == "__main__":
     logging.basicConfig(
-        level = logging.INFO,
+        level = logging.WARNING,
         format = '%(asctime)s.%(msecs)03d %(levelname)s: %(message)s',
         datefmt = '%Y-%m-%d %H:%M:%S',
         encoding = 'utf-8'
     )
-    logging.debug('Logging initialized')
+    logger = logging.getLogger(__name__)
+    logger.setLevel(logging.INFO)
+    logger.info('Logging initialized')
     try:
         main()
     except Exception as e:
