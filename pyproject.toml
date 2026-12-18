@@ -1,0 +1,22 @@
+[project]
+name = "snowfall-snippets"
+dynamic = ["version"]
+description = "some useful functions"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+]
+license = "Apache-2.0 OR MIT"
+authors = [ { name = "nosnowfall" } ]
+
+[tool.hatch.version]
+path = "src/snowfall_snippets/__init__.py"
+
+[project.urls]
+Documentation = "https://github.com/nosnowfall/snowfall_snippets"
+"Source code" = "https://github.com/nosnowfall/snowfall_snippets"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
